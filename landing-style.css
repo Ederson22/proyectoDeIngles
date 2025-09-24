@@ -1,0 +1,64 @@
+/* Estilos generales de la página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5; /* Un gris muy claro para el fondo */
+}
+
+/* Estilos del Header y el Footer */
+header {
+    background-color: #ffffff !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand .fw-bold {
+    color: #0d6efd; /* Color azul de Bootstrap para el texto del logo */
+}
+
+footer {
+    background-color: #343a40 !important; /* Gris oscuro para el footer */
+}
+
+/* Estilos de las tarjetas de nivel */
+.level-card {
+    border: none;
+    border-radius: 1rem;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.level-card:hover {
+    transform: translateY(-10px); /* Efecto de "levantar" la tarjeta al pasar el mouse */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.level-card .card-body {
+    padding: 3rem;
+}
+
+/* Estilos de los iconos de las tarjetas */
+.level-card .fa-book-reader,
+.level-card .fa-graduation-cap {
+    color: #0d6efd; /* Azul de Bootstrap */
+    font-size: 4rem; /* Iconos más grandes */
+}
+
+/* Color para el botón del Nivel A2 (para que sea diferente del A1) */
+.btn-success {
+    background-color: #28a745; /* Verde de Bootstrap */
+    border-color: #28a745;
+}
+
+/* Estilos para que los títulos y descripciones sean más legibles */
+.card-title {
+    font-weight: bold;
+    color: #343a40;
+}
+
+.card-text {
+    font-size: 1.1rem;
+}
+
+/* Estilos para el texto principal */
+.display-4 {
+    font-weight: 700;
+    color: #212529;
+}

@@ -1,0 +1,44 @@
+/* Estilos generales */
+body {
+    background-color: #f8f9fa; /* Un gris muy claro para el fondo */
+    font-family: Arial, sans-serif;
+}
+
+.logo {
+    width: 120px; /* Tamaño del logo */
+    height: auto;
+}
+
+/* Estilos de la sección de lecciones con scroll */
+.lessons-scroll-area {
+    max-height: 400px; /* Altura máxima del contenedor */
+    overflow-y: auto; /* Habilita el scroll vertical */
+    border: 1px solid #dee2e6; /* Borde sutil */
+    border-radius: 0.25rem;
+}
+
+/* Estilos para cada caja de lección */
+.lesson-item {
+    transition: all 0.3s ease-in-out; /* Transición suave al pasar el cursor */
+    cursor: pointer;
+}
+
+.lesson-item:hover {
+    background-color: #e9ecef; /* Color al pasar el cursor */
+}
+
+.lesson-completed {
+    background-color: #d4edda; /* Verde claro para lecciones completadas */
+    border-color: #c3e6cb;
+}
+
+.lesson-completed .completed-icon {
+    display: inline-block; /* Muestra el icono de chulo */
+    margin-left: 10px;
+    color: #155724; /* Verde oscuro para el icono */
+}
+
+/* Ocultar el icono por defecto */
+.completed-icon {
+    display: none;
+}

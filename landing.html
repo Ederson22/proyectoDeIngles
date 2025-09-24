@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn English Online - Inicia tu Viaje</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="landing-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="bg-light py-3 border-bottom">
+        <nav class="container navbar navbar-expand-lg navbar-light">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="https://i.ibb.co/L5h9p43/logo.png" alt="Logo Learn English Online" width="40" class="me-2">
+                <span class="fw-bold">Learn English Online</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./upcoming-courses.html">Cursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5" id="courses">
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold">Elige tu Nivel de Inglés</h1>
+            <p class="lead text-muted">Aprende a tu propio ritmo y alcanza tus objetivos.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card p-4 shadow-sm text-center level-card">
+                    <div class="card-body">
+                        <i class="fas fa-book-reader fa-3x mb-3 text-primary"></i> <h2 class="card-title mb-3">Nivel A1 - Principiante</h2>
+                        <p class="card-text text-muted">
+                            ¡Comienza tu viaje en el inglés! Aprende saludos básicos, vocabulario esencial
+                            y estructuras de frases simples.
+                        </p>
+                        <a href="index.html?level=a1" class="btn btn-primary btn-lg mt-3">Empezar Curso A1</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card p-4 shadow-sm text-center level-card">
+                    <div class="card-body">
+                        <i class="fas fa-graduation-cap fa-3x mb-3 text-success"></i> <h2 class="card-title mb-3">Nivel A2 - Elemental</h2>
+                        <p class="card-text text-muted">
+                            ¡Construye sobre tu base! Expande tu vocabulario, mejora la gramática
+                            e interactúa en conversaciones sencillas.
+                        </p>
+                        
+                        <a href="index.html?level=a2" class="btn btn-success btn-lg mt-3">Empezar Curso A2</a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2024 Learn English Online. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
